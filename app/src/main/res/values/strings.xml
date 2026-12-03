@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">Публикации</string>
+    <string name="error_no_internet">Нет подключения к интернету</string>
+    <string name="error_not_found">Публикация не найдена</string>
+    <string name="error_server">Сервер недоступен, попробуйте позже</string>
+    <string name="error_unknown">Что-то пошло не так</string>
 </resources>
