@@ -1,0 +1,8 @@
+<resources>
+    <plurals name="posts_count">
+        <item quantity="one">%d публикация</item>
+        <item quantity="few">%d публикации</item>
+        <item quantity="many">%d публикаций</item>
+        <item quantity="other">%d публикации</item>
+    </plurals>
+</resources>
