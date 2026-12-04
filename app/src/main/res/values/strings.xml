@@ -2,8 +2,10 @@
     <string name="app_name">Публикации</string>
     <string name="posts_title">Публикации</string>
     <string name="posts_empty">Публикаций пока нет</string>
+    <string name="post_details_title">Публикация</string>
     <string name="post_id">#%1$d</string>
     <string name="retry">Повторить</string>
+    <string name="back">Назад</string>
     <string name="error_no_internet">Нет подключения к интернету</string>
     <string name="error_not_found">Публикация не найдена</string>
     <string name="error_server">Сервер недоступен, попробуйте позже</string>

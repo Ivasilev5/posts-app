@@ -7,7 +7,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import com.ivasilev.posts.presentation.designsystem.theme.PostsTheme
-import com.ivasilev.posts.presentation.list.PostListRoot
+import com.ivasilev.posts.presentation.navigation.PostsNavHost
 import java.util.Locale
 
 class MainActivity : ComponentActivity() {
@@ -24,7 +24,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             PostsTheme {
-                PostListRoot(onPostClick = {})
+                PostsNavHost()
             }
         }
     }
